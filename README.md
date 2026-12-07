@@ -2,7 +2,7 @@
 
 **Live site:** [kiranmaimandali.com](https://kiranmaimandali.com)
 
-The personal portfolio of **Kiranmai Mandali**, a Data Designer, AI Innovator and Product Analyst based in San Francisco. It brings together more than six years of work in enterprise data modeling, data governance and product ownership, along with recent AI projects: internal tools and agent-based workflows that take manual work off people's plates.
+The personal portfolio of **Kiranmai Mandali**, a Data Architect, AI Innovator and Product Manager based in San Francisco. It brings together more than six years of work in enterprise data modeling, data governance and product ownership, along with recent AI projects: internal tools and agent-based workflows that take manual work off people's plates.
 
 The site is a single responsive page. Visitors can see what I build and how I think about data, download my CV, and contact me directly.
 
